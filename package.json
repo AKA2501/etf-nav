@@ -1,15 +1,16 @@
 {
-  "name": "etf-nav-alert",
-  "version": "1.0.0",
+  "name": "etf-nav-monitor",
+  "version": "2.0.0",
   "private": true,
-  "description": "Twice-daily Telegram alert when a top-100 liquid NSE-listed ETF trades below its live iNAV",
+  "description": "Twice-daily NSE watchlist ranking using 20 DMA, NAV and iNAV",
   "main": "check-etf-nav.js",
   "scripts": {
     "start": "node --env-file-if-exists=.env check-etf-nav.js",
-    "test": "node --env-file-if-exists=.env --env DRY_RUN=1 check-etf-nav.js",
-    "force": "node --env-file-if-exists=.env --env STALE_OK=1 check-etf-nav.js"
+    "test": "node --test",
+    "preview": "node --env-file-if-exists=.env check-etf-nav.js --dry-run",
+    "preview:stale": "node --env-file-if-exists=.env check-etf-nav.js --dry-run --stale-ok"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=22.9.0"
   }
 }

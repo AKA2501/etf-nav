@@ -1,0 +1,430 @@
+[
+  {
+    "symbol": "ABSLBANETF",
+    "asset": "Nifty Bank"
+  },
+  {
+    "symbol": "ABSLNN50ET",
+    "asset": "Nifty Next 50"
+  },
+  {
+    "symbol": "ALPHA",
+    "asset": "NIFTY Alpha 50 Index"
+  },
+  {
+    "symbol": "ALPHAETF",
+    "asset": "Mirae Asset Nifty 200 Alpha 30 ETF"
+  },
+  {
+    "symbol": "ALPL30IETF",
+    "asset": "Nifty Alpha Low-Volatility 30 Index"
+  },
+  {
+    "symbol": "AUTOBEES",
+    "asset": "Nifty Auto TRI"
+  },
+  {
+    "symbol": "AUTOIETF",
+    "asset": "Nifty Auto Index"
+  },
+  {
+    "symbol": "AXISNIFTY",
+    "asset": "Nifty 50"
+  },
+  {
+    "symbol": "AXISTECETF",
+    "asset": "NIFTY IT Index"
+  },
+  {
+    "symbol": "BANKBEES",
+    "asset": "Nifty Bank"
+  },
+  {
+    "symbol": "BANKBETF",
+    "asset": "Bajaj Finserv Nifty Bank ETF"
+  },
+  {
+    "symbol": "BANKIETF",
+    "asset": "Nifty Bank"
+  },
+  {
+    "symbol": "BANKNIFTY1",
+    "asset": "Nifty Bank"
+  },
+  {
+    "symbol": "BFSI",
+    "asset": "Nifty Financial Services Index"
+  },
+  {
+    "symbol": "BSE500IETF",
+    "asset": "S&P BSE 500 index"
+  },
+  {
+    "symbol": "BSLNIFTY",
+    "asset": "Nifty 50"
+  },
+  {
+    "symbol": "COMMOIETF",
+    "asset": "ICICI Prudential Nifty Commodities ETF"
+  },
+  {
+    "symbol": "CONSUMBEES",
+    "asset": "Nifty India Consumption TRI"
+  },
+  {
+    "symbol": "CONSUMIETF",
+    "asset": "Nifty India Consumption Index"
+  },
+  {
+    "symbol": "CPSEETF",
+    "asset": "CPSE ETF"
+  },
+  {
+    "symbol": "DIVOPPBEES",
+    "asset": "Nifty Dividend Opportunities 50 TRI"
+  },
+  {
+    "symbol": "EQUAL50ADD",
+    "asset": "NIFTY 50 Equal Weight Index"
+  },
+  {
+    "symbol": "FINIETF",
+    "asset": "ICICI Prudential Nifty Financial Services Ex-Bank ETF"
+  },
+  {
+    "symbol": "FMCGIETF",
+    "asset": "Nifty FMCG Index"
+  },
+  {
+    "symbol": "HDFCBSE500",
+    "asset": "HDFC S&P BSE 500 ETF"
+  },
+  {
+    "symbol": "HDFCLOWVOL",
+    "asset": "HDFC NIFTY100 Low Volatility 30 ETF"
+  },
+  {
+    "symbol": "HDFCMID150",
+    "asset": "HDFC NIFTY Midcap 150 ETF"
+  },
+  {
+    "symbol": "HDFCMOMENT",
+    "asset": "HDFC NIFTY200 Momentum 30 ETF"
+  },
+  {
+    "symbol": "HDFCNEXT50",
+    "asset": "HDFC NIFTY NEXT 50 ETF"
+  },
+  {
+    "symbol": "HDFCNIF100",
+    "asset": "HDFC NIFTY 100 ETF"
+  },
+  {
+    "symbol": "HDFCNIFBAN",
+    "asset": "Nifty Bank"
+  },
+  {
+    "symbol": "HDFCNIFIT",
+    "asset": "HDFC NIFTY IT ETF"
+  },
+  {
+    "symbol": "HDFCNIFTY",
+    "asset": "Nifty 50"
+  },
+  {
+    "symbol": "HDFCPSUBK",
+    "asset": "HDFC NIFTY PSU BANK ETF"
+  },
+  {
+    "symbol": "HDFCPVTBAN",
+    "asset": "HDFC NIFTY Private Bank ETF"
+  },
+  {
+    "symbol": "HDFCSENSEX",
+    "asset": "SENSEX"
+  },
+  {
+    "symbol": "HDFCSML250",
+    "asset": "HDFC NIFTY Smallcap 250 ETF"
+  },
+  {
+    "symbol": "HEALTHIETF",
+    "asset": "Nifty Healthcare Index"
+  },
+  {
+    "symbol": "HEALTHY",
+    "asset": "Nifty Healthcare TRI"
+  },
+  {
+    "symbol": "HNGSNGBEES",
+    "asset": "Hang Seng Index"
+  },
+  {
+    "symbol": "ICICIB22",
+    "asset": "S&P BSE BHARAT 22 index"
+  },
+  {
+    "symbol": "INFRABEES",
+    "asset": "Nifty Infra"
+  },
+  {
+    "symbol": "INFRAIETF",
+    "asset": "ICICI Prudential Nifty Infrastructure ETF"
+  },
+  {
+    "symbol": "IT",
+    "asset": "NIFTY IT Index"
+  },
+  {
+    "symbol": "ITBEES",
+    "asset": "Nifty IT TRI"
+  },
+  {
+    "symbol": "ITETF",
+    "asset": "Mirae Asset Nifty IT ETF"
+  },
+  {
+    "symbol": "ITETFADD",
+    "asset": "DSP Nifty IT ETF"
+  },
+  {
+    "symbol": "ITIETF",
+    "asset": "Nifty IT Index"
+  },
+  {
+    "symbol": "JUNIORBEES",
+    "asset": "Nifty Next 50"
+  },
+  {
+    "symbol": "LOWVOL1",
+    "asset": "Kotak Nifty 100 Low Vol 30 ETF"
+  },
+  {
+    "symbol": "LOWVOLIETF",
+    "asset": "Nifty 100 Low Volatility 30 Index"
+  },
+  {
+    "symbol": "MAFANG",
+    "asset": "NYSE FANG+ Total Return Index"
+  },
+  {
+    "symbol": "MAHKTECH",
+    "asset": "Hang Seng TECH Total Return Index"
+  },
+  {
+    "symbol": "MAKEINDIA",
+    "asset": "Nifty India Manufacturing Total Return Index"
+  },
+  {
+    "symbol": "MASPTOP50",
+    "asset": "S&P 500 Top 50 Total Return Index"
+  },
+  {
+    "symbol": "MID150BEES",
+    "asset": "Nifty Midcap 150 TRI"
+  },
+  {
+    "symbol": "MIDCAP",
+    "asset": "Nifty Midcap 50 Index"
+  },
+  {
+    "symbol": "MIDCAPETF",
+    "asset": "Mirae Asset Mutual Fund - Mirae Asset Nifty Midcap 150 ETF"
+  },
+  {
+    "symbol": "MIDCAPIETF",
+    "asset": "Nifty Midcap 150"
+  },
+  {
+    "symbol": "MIDQ50ADD",
+    "asset": "Nifty Midcap 150 Quality 50 Index"
+  },
+  {
+    "symbol": "MIDSELIETF",
+    "asset": "S&P BSE Midcap Select Index"
+  },
+  {
+    "symbol": "MNC",
+    "asset": "Kotak Nifty MNC ETF"
+  },
+  {
+    "symbol": "MOHEALTH",
+    "asset": "Motilal Oswal S&P BSE Healthcare ETF"
+  },
+  {
+    "symbol": "MOM100",
+    "asset": "Nifty Midcap 100"
+  },
+  {
+    "symbol": "MOM30IETF",
+    "asset": "ICICI Prudential Nifty 200 Momentum 30 ETF"
+  },
+  {
+    "symbol": "MOMENTUM",
+    "asset": "Aditya Birla Sun Life Nifty 200 Momentum 30 ETF"
+  },
+  {
+    "symbol": "MOMOMENTUM",
+    "asset": "Nifty 200 Momentum 30 Total Return Index"
+  },
+  {
+    "symbol": "MON100",
+    "asset": "Nasdaq100"
+  },
+  {
+    "symbol": "MONIFTY500",
+    "asset": "Motilal Oswal Nifty 500 ETF"
+  },
+  {
+    "symbol": "MONQ50",
+    "asset": "Nasdaq Q-50 Total Return Index"
+  },
+  {
+    "symbol": "MOREALTY",
+    "asset": "Motilal Oswal Nifty Realty ETF"
+  },
+  {
+    "symbol": "MOSMALL250",
+    "asset": "Motilal Oswal Nifty Smallcap 250 ETF"
+  },
+  {
+    "symbol": "MOVALUE",
+    "asset": "Motilal Oswal S&P BSE Enhanced Value ETF"
+  },
+  {
+    "symbol": "NEXT50IETF",
+    "asset": "Nifty Next 50"
+  },
+  {
+    "symbol": "NIF100BEES",
+    "asset": "Nifty 100 TRI"
+  },
+  {
+    "symbol": "NIF100IETF",
+    "asset": "Nifty 100"
+  },
+  {
+    "symbol": "NIFITETF",
+    "asset": "UTI Nifty IT ETF"
+  },
+  {
+    "symbol": "NIFMID150",
+    "asset": "UTI Nifty Midcap 150 Exchange Traded Fund (ETF)"
+  },
+  {
+    "symbol": "NIFTY1",
+    "asset": "Nifty 50"
+  },
+  {
+    "symbol": "NIFTY50ADD",
+    "asset": "Nifty 50 Index"
+  },
+  {
+    "symbol": "NIFTYBEES",
+    "asset": "Nifty 50"
+  },
+  {
+    "symbol": "NIFTYETF",
+    "asset": "Nifty 50"
+  },
+  {
+    "symbol": "NIFTYIETF",
+    "asset": "Nifty 50"
+  },
+  {
+    "symbol": "NIFTYQLITY",
+    "asset": "Aditya Birla Sun Life Nifty 200 Quality 30 ETF"
+  },
+  {
+    "symbol": "NV20",
+    "asset": "Nifty50 Value 20"
+  },
+  {
+    "symbol": "NV20BEES",
+    "asset": "Nifty50 Value20 TRI"
+  },
+  {
+    "symbol": "NV20IETF",
+    "asset": "Nifty50 Value 20"
+  },
+  {
+    "symbol": "PHARMABEES",
+    "asset": "Nifty Pharma TRI"
+  },
+  {
+    "symbol": "PSUBANK",
+    "asset": "Nifty PSU Bank"
+  },
+  {
+    "symbol": "PSUBNKBEES",
+    "asset": "Nifty PSU Bank"
+  },
+  {
+    "symbol": "PSUBNKIETF",
+    "asset": "ICICI Prudential Nifty PSU Bank ETF"
+  },
+  {
+    "symbol": "PVTBANIETF",
+    "asset": "Nifty Private Bank Index"
+  },
+  {
+    "symbol": "PVTBANKADD",
+    "asset": "DSP Nifty Private Bank ETF"
+  },
+  {
+    "symbol": "SBIETFCON",
+    "asset": "Nifty India Consumption Index"
+  },
+  {
+    "symbol": "SBIETFIT",
+    "asset": "Nifty IT Index"
+  },
+  {
+    "symbol": "SBIETFPB",
+    "asset": "Nifty Private Bank Index"
+  },
+  {
+    "symbol": "SENSEXETF",
+    "asset": "Mirae Asset S&P BSE Sensex ETF"
+  },
+  {
+    "symbol": "SETFNIF50",
+    "asset": "Nifty 50"
+  },
+  {
+    "symbol": "SETFNIFBK",
+    "asset": "Nifty Bank"
+  },
+  {
+    "symbol": "SETFNN50",
+    "asset": "Nifty Next 50"
+  },
+  {
+    "symbol": "SMALLCAP",
+    "asset": "Mirae Asset Nifty Smallcap 250 Momentum Quality 100 ETF"
+  },
+  {
+    "symbol": "TECH",
+    "asset": "Nifty IT TRI Index"
+  },
+  {
+    "symbol": "TNIDETF",
+    "asset": "Nifty India Digital Index"
+  },
+  {
+    "symbol": "UTIBANKETF",
+    "asset": "Nifty Bank"
+  },
+  {
+    "symbol": "UTINEXT50",
+    "asset": "Nifty Next 50"
+  },
+  {
+    "symbol": "UTINIFTETF",
+    "asset": "Nifty 50"
+  },
+  {
+    "symbol": "UTISENSETF",
+    "asset": "SENSEX"
+  }
+]

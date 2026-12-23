@@ -1,23 +1,28 @@
-name: ETF discount alert
+name: ETF watchlist alerts
 
-# Triggers twice every trading day, Mon-Fri, IST:
-#   10:00 IST and 14:30 IST
-#
-# Scheduling is handled by cron-job.org, which posts to the workflow_dispatch
-# REST API at those exact times (see README -> "Scheduling (cron-job.org)").
-# GitHub's own schedule() trigger is intentionally NOT used: with both enabled
-# every run would fire twice and you would get two Telegram messages.
-# The commented block below is the UTC equivalent if you ever want to go back
-# to the built-in scheduler (it can lag 5-30 min and pauses after 60 days of
-# repo inactivity).
+# Normal NSE market opening and closing (IST), Monday-Friday.
+# GitHub's scheduler uses UTC; an exchange holiday is skipped when the
+# NSE snapshot is not from the current trading day.
 on:
-  # schedule:
-  #   - cron: "30 4 * * 1-5"   # 10:00 IST
-  #   - cron: "0 9 * * 1-5"    # 14:30 IST
+  schedule:
+    - cron: "45 3 * * 1-5"
+    - cron: "0 10 * * 1-5"
   workflow_dispatch:
     inputs:
+      phase:
+        description: Report phase (MANUAL normally for testing)
+        type: choice
+        options:
+          - MANUAL
+          - OPEN
+          - CLOSE
+        default: MANUAL
       stale_ok:
-        description: "Send even if the NSE snapshot is not from today (manual test)"
+        description: Allow an older NSE snapshot for testing
+        type: boolean
+        default: false
+      dry_run:
+        description: Print the report without sending Telegram
         type: boolean
         default: true
 
@@ -31,17 +36,26 @@ concurrency:
 jobs:
   alert:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-
-      - name: Check ETF discounts and alert on Telegram
+      - name: Test ranking and report logic
+        run: npm test
+      - name: Restore historical market data cache
+        uses: actions/cache@v4
+        with:
+          path: .cache/bhavcopy
+          key: ${{ runner.os }}-nse-cm-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            ${{ runner.os }}-nse-cm-v1-
+      - name: Rank reference ETFs and send report
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          STALE_OK: ${{ github.event_name == 'workflow_dispatch' && inputs.stale_ok && '1' || '' }}
+          MARKET_PHASE: ${{ github.event_name == 'schedule' && (github.event.schedule == '45 3 * * 1-5' && 'OPEN' || 'CLOSE') || inputs.phase || 'MANUAL' }}
+          STALE_OK: ${{ github.event_name == 'workflow_dispatch' && inputs.stale_ok && '1' || '0' }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
         run: node check-etf-nav.js
